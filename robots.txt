@@ -11,4 +11,5 @@ Allow: /
 User-agent: Yeti
 Allow: /
 
+Sitemap: https://obededom-hub.github.io/sitemap_index.xml
 Sitemap: https://obededom-hub.github.io/sitemap.xml
