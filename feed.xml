@@ -2,17 +2,25 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://obededom-hub.github.io/</id>
   <title>TRENDLY</title>
-  <updated>2026-12-03T00:22:10+09:00</updated>
+  <updated>2026-12-03T06:06:47+09:00</updated>
   <link href="https://obededom-hub.github.io/" rel="alternate"/>
   <link href="https://obededom-hub.github.io/feed.xml" rel="self"/>
   <author><name>TRENDLY 편집부</name></author>
+  <entry>
+    <id>https://obededom-hub.github.io/%EC%B9%B4%EB%93%9C-%ED%8F%AC%EC%9D%B8%ED%8A%B8-%EC%BA%90%EC%8B%9C%EB%B0%B1-%ED%98%84%EA%B8%88%ED%99%94-%EC%A0%81%EB%A6%BD%EB%A5%A0-%EC%BA%90%EC%8B%9C%EB%B0%B1-%EC%B5%9C%EC%A0%81-%EC%A1%B0%ED%95%A9%EC%9D%80.html</id>
+    <title>카드 포인트 캐시백 현금화, 적립률 캐시백 최적 조합은?</title>
+    <link href="https://obededom-hub.github.io/%EC%B9%B4%EB%93%9C-%ED%8F%AC%EC%9D%B8%ED%8A%B8-%EC%BA%90%EC%8B%9C%EB%B0%B1-%ED%98%84%EA%B8%88%ED%99%94-%EC%A0%81%EB%A6%BD%EB%A5%A0-%EC%BA%90%EC%8B%9C%EB%B0%B1-%EC%B5%9C%EC%A0%81-%EC%A1%B0%ED%95%A9%EC%9D%80.html" rel="alternate"/>
+    <published>2026-12-03T06:06:47+09:00</published>
+    <updated>2026-12-03T06:06:47+09:00</updated>
+    <summary type="text">## 핵심 요약 - 월 100만 원 사용 기준, 적립률과 캐시백을 섞어 쓰는 조합이 가장 이득이다. - 특정 카드사 포인트는 현금화가 어렵고, 전환 수수료도 발생할 수 있다. - 할인과 적립을 중복 적용하는 구조를 파악해야 실제 손익이 달라진다. - 이번 달부터 카드별</summary>
+  </entry>
   <entry>
     <id>https://obededom-hub.github.io/%EC%B2%AD%EB%85%84-%EC%A0%84%EC%9B%94%EC%84%B8-%EB%B3%B4%EC%A6%9D%EA%B8%88-%EC%A7%80%EC%9B%90%EA%B8%88-%EB%88%84%EA%B0%80-%EB%B0%9B%EC%9D%84%EA%B9%8C-%EC%A1%B0%EA%B1%B4%EA%B3%BC-%EC%8B%A0%EC%B2%AD%EC%B2%98-%EC%B4%9D%EC%A0%95%EB%A6%AC.html</id>
     <title>청년 전월세 보증금 지원금, 누가 받을까? 조건과 신청처 총정리</title>
     <link href="https://obededom-hub.github.io/%EC%B2%AD%EB%85%84-%EC%A0%84%EC%9B%94%EC%84%B8-%EB%B3%B4%EC%A6%9D%EA%B8%88-%EC%A7%80%EC%9B%90%EA%B8%88-%EB%88%84%EA%B0%80-%EB%B0%9B%EC%9D%84%EA%B9%8C-%EC%A1%B0%EA%B1%B4%EA%B3%BC-%EC%8B%A0%EC%B2%AD%EC%B2%98-%EC%B4%9D%EC%A0%95%EB%A6%AC.html" rel="alternate"/>
     <published>2026-12-03T00:22:10+09:00</published>
     <updated>2026-12-03T00:22:10+09:00</updated>
-    <summary type="text">## 핵심 요약 - 청년과 신혼부부를 위한 전월세 지원은 월세 직불과 보증금 대출 두 갈래로 나뉜다. - 신청은 정부24와 주택도시기금 홈페이지가 주된 창구다. - 소득과 자산 요건을 꼼꼼히 확인해야 신청 거절을 피할 수 있다. - 자격 요건을 자가 점검한 후 필요한</summary>
+    <summary type="text">핵심 요약 - 청년과 신혼부부를 위한 전월세 지원은 월세 직불과 보증금 대출 두 갈래로 나뉜다. - 신청은 정부24와 주택도시기금 홈페이지가 주된 창구다. - 소득과 자산 요건을 꼼꼼히 확인해야 신청 거절을 피할 수 있다. - 자격 요건을 자가 점검한 후 필요한</summary>
   </entry>
   <entry>
     <id>https://obededom-hub.github.io/%EA%B5%AD%EB%AF%BC%EC%97%B0%EA%B8%88-3%EC%B8%B5-%EA%B5%AC%EC%A1%B0-%EC%97%B0%EA%B8%88-%EC%88%98%EB%A0%B9%EC%95%A1-%EB%86%92%EC%9D%B4%EB%8A%94-%EB%B2%95-%ED%95%B5%EC%8B%AC-%EA%B3%B5%EA%B0%9C.html</id>
@@ -237,13 +245,5 @@
     <published>2026-11-28T18:18:09+09:00</published>
     <updated>2026-11-28T18:18:09+09:00</updated>
     <summary type="text">핵심 요약 - 구글의 오픈소스 기술 ABFS 활용으로 에이전트 빌드 시간이 80분 2분 단축됨 - 기존 시드/디(시)디 파이프라인 대비 처리 속도와 자원 효율이 크게 향상됨 - 개발자 반복 작업 감소로 생산성 증대 및 클라우드 비용 절감 효과 확인 - 복잡한 인프</summary>
-  </entry>
-  <entry>
-    <id>https://obededom-hub.github.io/%EA%B9%80%EA%B5%AC%EB%9D%BC-%EC%95%84%EB%93%A4-%EA%B7%B8%EB%A6%AC-%ED%8D%BC%EB%8B%88%EB%B0%95%EC%8A%A4-%EC%82%AC%EA%B8%B0-%ED%95%B4%EB%AA%85-%EC%9B%90%EB%B3%B8-%ED%99%95%EC%9D%B8-%EA%B2%B0%EA%B3%BC-%EA%B3%B5%EA%B0%9C.html</id>
-    <title>김구라 아들 그리 퍼니박스 사기 해명, 원본 확인 결과 공개</title>
-    <link href="https://obededom-hub.github.io/%EA%B9%80%EA%B5%AC%EB%9D%BC-%EC%95%84%EB%93%A4-%EA%B7%B8%EB%A6%AC-%ED%8D%BC%EB%8B%88%EB%B0%95%EC%8A%A4-%EC%82%AC%EA%B8%B0-%ED%95%B4%EB%AA%85-%EC%9B%90%EB%B3%B8-%ED%99%95%EC%9D%B8-%EA%B2%B0%EA%B3%BC-%EA%B3%B5%EA%B0%9C.html" rel="alternate"/>
-    <published>2026-11-28T18:17:49+09:00</published>
-    <updated>2026-11-28T18:17:49+09:00</updated>
-    <summary type="text">핵심 요약 - 김구라 아들 그리가 퍼니박스 광고 모델 시절 사기 의혹을 받았다. - 본인은 의도된 기만이 아닌 제작진과 합의된 범위 내 문제였다고 해명했다. - 과거 광고 영상 원본과 최근 입장은 상이하다는 지적이 나온다. - 소비자는 광고의 법적 효력과 실제 서</summary>
   </entry>
 </feed>
