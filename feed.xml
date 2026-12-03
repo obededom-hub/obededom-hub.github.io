@@ -2,17 +2,25 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://obededom-hub.github.io/</id>
   <title>TRENDLY</title>
-  <updated>2026-12-03T12:12:05+09:00</updated>
+  <updated>2026-12-03T18:17:15+09:00</updated>
   <link href="https://obededom-hub.github.io/" rel="alternate"/>
   <link href="https://obededom-hub.github.io/feed.xml" rel="self"/>
   <author><name>TRENDLY 편집부</name></author>
+  <entry>
+    <id>https://obededom-hub.github.io/%EC%86%8C%EC%83%81%EA%B3%B5%EC%9D%B8-%EC%A7%80%EC%9B%90%EA%B8%88-%EB%A7%A4%EC%B6%9C-%EB%B6%80%EB%8B%B4%EA%B8%88-%EC%A7%80%EC%9B%90-%EA%B3%A0%EC%9A%A9%EC%9D%80-%EC%A7%80%EC%9B%90%EB%90%A0%EA%B9%8C.html</id>
+    <title>소상공인 지원금 매출 부담금 지원, 고용은 지원될까?</title>
+    <link href="https://obededom-hub.github.io/%EC%86%8C%EC%83%81%EA%B3%B5%EC%9D%B8-%EC%A7%80%EC%9B%90%EA%B8%88-%EB%A7%A4%EC%B6%9C-%EB%B6%80%EB%8B%B4%EA%B8%88-%EC%A7%80%EC%9B%90-%EA%B3%A0%EC%9A%A9%EC%9D%80-%EC%A7%80%EC%9B%90%EB%90%A0%EA%B9%8C.html" rel="alternate"/>
+    <published>2026-12-03T18:17:15+09:00</published>
+    <updated>2026-12-03T18:17:15+09:00</updated>
+    <summary type="text">## 핵심 요약 - 매출 감소분, 고정비, 고용보험료 등 항목별 지원금이 구분된다. - 현금성 보조금과 세액공제 등 비현금 지원의 성격이 다르다. - 상생페이백 등 소비 진작형 지원은 카드 사용액에 기반한다. - 신청 전 매출 기준과 지원 자격 요건을 반드시 확인해야</summary>
+  </entry>
   <entry>
     <id>https://obededom-hub.github.io/%EC%A0%95%EB%B6%80-%EC%A7%80%EC%9B%90%EA%B8%88-%EC%8B%A0%EC%B2%AD-%EC%A1%B0%EA%B1%B4-%EC%84%9C%EB%A5%98-%EA%B8%B0%EA%B0%84-%EB%88%84%EA%B0%80-%EB%B0%9B%EC%9D%84-%EC%88%98-%EC%9E%88%EB%82%98-%EC%B4%9D%EC%A0%95%EB%A6%AC.html</id>
     <title>정부 지원금 신청 조건·서류·기간, 누가 받을 수 있나 총정리</title>
     <link href="https://obededom-hub.github.io/%EC%A0%95%EB%B6%80-%EC%A7%80%EC%9B%90%EA%B8%88-%EC%8B%A0%EC%B2%AD-%EC%A1%B0%EA%B1%B4-%EC%84%9C%EB%A5%98-%EA%B8%B0%EA%B0%84-%EB%88%84%EA%B0%80-%EB%B0%9B%EC%9D%84-%EC%88%98-%EC%9E%88%EB%82%98-%EC%B4%9D%EC%A0%95%EB%A6%AC.html" rel="alternate"/>
     <published>2026-12-03T12:12:05+09:00</published>
     <updated>2026-12-03T12:12:05+09:00</updated>
-    <summary type="text">## 핵심 요약 - 2026년 정부 지원금은 근로, 자녀, 주거, 신용 분야로 나뉘며 소득 기준이 핵심입니다. - 신청 전 국민연금공단 소득 정보 확인서로 대상 여부를 반드시 사전 체크하세요. - 신청은 정부24 또는 각 기관 사이트에서 가능하며, 서류는 최소화하는 추</summary>
+    <summary type="text">핵심 요약 - 2026년 정부 지원금은 근로, 자녀, 주거, 신용 분야로 나뉘며 소득 기준이 핵심입니다. - 신청 전 국민연금공단 소득 정보 확인서로 대상 여부를 반드시 사전 체크하세요. - 신청은 정부24 또는 각 기관 사이트에서 가능하며, 서류는 최소화하는 추</summary>
   </entry>
   <entry>
     <id>https://obededom-hub.github.io/%EC%B9%B4%EB%93%9C-%ED%8F%AC%EC%9D%B8%ED%8A%B8-%EC%BA%90%EC%8B%9C%EB%B0%B1-%ED%98%84%EA%B8%88%ED%99%94-%EC%A0%81%EB%A6%BD%EB%A5%A0-%EC%BA%90%EC%8B%9C%EB%B0%B1-%EC%B5%9C%EC%A0%81-%EC%A1%B0%ED%95%A9%EC%9D%80.html</id>
@@ -237,13 +245,5 @@
     <published>2026-11-29T00:22:22+09:00</published>
     <updated>2026-11-29T00:22:22+09:00</updated>
     <summary type="text">핵심 요약 - 구글의 ABFS가 안드로이드 빌드 시간을 기존 대비 극적으로 단축한다. - 오픈소스로 공개되어 개발자 누구나 즉시 적용 가능하다. - 대규모 프로젝트에서 발생하는 지연 문제를 근본적으로 해결한다. - 개발자 환경 설정만 조정하면 성능 향상을 체감할</summary>
-  </entry>
-  <entry>
-    <id>https://obededom-hub.github.io/%ED%87%B4%EA%B7%BC-%ED%9B%84-1%EC%8B%9C%EA%B0%84-%EB%B6%80%EC%97%85-%ED%98%84%EC%8B%A4%EC%A0%81%EC%9C%BC%EB%A1%9C-%EC%8B%9C%EC%9E%91%ED%95%A0-%EC%88%98-%EC%9E%88%EB%8A%94-7%EA%B0%80%EC%A7%80-%EC%A0%95%EB%A6%AC.html</id>
-    <title>퇴근 후 1시간 부업, 현실적으로 시작할 수 있는 7가지 정리</title>
-    <link href="https://obededom-hub.github.io/%ED%87%B4%EA%B7%BC-%ED%9B%84-1%EC%8B%9C%EA%B0%84-%EB%B6%80%EC%97%85-%ED%98%84%EC%8B%A4%EC%A0%81%EC%9C%BC%EB%A1%9C-%EC%8B%9C%EC%9E%91%ED%95%A0-%EC%88%98-%EC%9E%88%EB%8A%94-7%EA%B0%80%EC%A7%80-%EC%A0%95%EB%A6%AC.html" rel="alternate"/>
-    <published>2026-11-29T00:22:05+09:00</published>
-    <updated>2026-11-29T00:22:05+09:00</updated>
-    <summary type="text">핵심 요약 - 퇴근 후 1시간, 초기 비용 0원 가능한 7가지 부업만 엄선 - 시간과 수익 상한이 명확한 분야를 표로 비교 - '크몽, 라이브커머스, 배달, 강의, 클라우드' 중심 분석 - 당장 오늘 실행 가능한 행동 요령 제시 1시간, 어떻게 쪼개야 하</summary>
   </entry>
 </feed>
