@@ -2,17 +2,25 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://obededom-hub.github.io/</id>
   <title>TRENDLY</title>
-  <updated>2026-12-03T06:06:47+09:00</updated>
+  <updated>2026-12-03T12:12:05+09:00</updated>
   <link href="https://obededom-hub.github.io/" rel="alternate"/>
   <link href="https://obededom-hub.github.io/feed.xml" rel="self"/>
   <author><name>TRENDLY 편집부</name></author>
+  <entry>
+    <id>https://obededom-hub.github.io/%EC%A0%95%EB%B6%80-%EC%A7%80%EC%9B%90%EA%B8%88-%EC%8B%A0%EC%B2%AD-%EC%A1%B0%EA%B1%B4-%EC%84%9C%EB%A5%98-%EA%B8%B0%EA%B0%84-%EB%88%84%EA%B0%80-%EB%B0%9B%EC%9D%84-%EC%88%98-%EC%9E%88%EB%82%98-%EC%B4%9D%EC%A0%95%EB%A6%AC.html</id>
+    <title>정부 지원금 신청 조건·서류·기간, 누가 받을 수 있나 총정리</title>
+    <link href="https://obededom-hub.github.io/%EC%A0%95%EB%B6%80-%EC%A7%80%EC%9B%90%EA%B8%88-%EC%8B%A0%EC%B2%AD-%EC%A1%B0%EA%B1%B4-%EC%84%9C%EB%A5%98-%EA%B8%B0%EA%B0%84-%EB%88%84%EA%B0%80-%EB%B0%9B%EC%9D%84-%EC%88%98-%EC%9E%88%EB%82%98-%EC%B4%9D%EC%A0%95%EB%A6%AC.html" rel="alternate"/>
+    <published>2026-12-03T12:12:05+09:00</published>
+    <updated>2026-12-03T12:12:05+09:00</updated>
+    <summary type="text">## 핵심 요약 - 2026년 정부 지원금은 근로, 자녀, 주거, 신용 분야로 나뉘며 소득 기준이 핵심입니다. - 신청 전 국민연금공단 소득 정보 확인서로 대상 여부를 반드시 사전 체크하세요. - 신청은 정부24 또는 각 기관 사이트에서 가능하며, 서류는 최소화하는 추</summary>
+  </entry>
   <entry>
     <id>https://obededom-hub.github.io/%EC%B9%B4%EB%93%9C-%ED%8F%AC%EC%9D%B8%ED%8A%B8-%EC%BA%90%EC%8B%9C%EB%B0%B1-%ED%98%84%EA%B8%88%ED%99%94-%EC%A0%81%EB%A6%BD%EB%A5%A0-%EC%BA%90%EC%8B%9C%EB%B0%B1-%EC%B5%9C%EC%A0%81-%EC%A1%B0%ED%95%A9%EC%9D%80.html</id>
     <title>카드 포인트 캐시백 현금화, 적립률 캐시백 최적 조합은?</title>
     <link href="https://obededom-hub.github.io/%EC%B9%B4%EB%93%9C-%ED%8F%AC%EC%9D%B8%ED%8A%B8-%EC%BA%90%EC%8B%9C%EB%B0%B1-%ED%98%84%EA%B8%88%ED%99%94-%EC%A0%81%EB%A6%BD%EB%A5%A0-%EC%BA%90%EC%8B%9C%EB%B0%B1-%EC%B5%9C%EC%A0%81-%EC%A1%B0%ED%95%A9%EC%9D%80.html" rel="alternate"/>
     <published>2026-12-03T06:06:47+09:00</published>
     <updated>2026-12-03T06:06:47+09:00</updated>
-    <summary type="text">## 핵심 요약 - 월 100만 원 사용 기준, 적립률과 캐시백을 섞어 쓰는 조합이 가장 이득이다. - 특정 카드사 포인트는 현금화가 어렵고, 전환 수수료도 발생할 수 있다. - 할인과 적립을 중복 적용하는 구조를 파악해야 실제 손익이 달라진다. - 이번 달부터 카드별</summary>
+    <summary type="text">핵심 요약 - 월 100만 원 사용 기준, 적립률과 캐시백을 섞어 쓰는 조합이 가장 이득이다. - 특정 카드사 포인트는 현금화가 어렵고, 전환 수수료도 발생할 수 있다. - 할인과 적립을 중복 적용하는 구조를 파악해야 실제 손익이 달라진다. - 이번 달부터 카드별</summary>
   </entry>
   <entry>
     <id>https://obededom-hub.github.io/%EC%B2%AD%EB%85%84-%EC%A0%84%EC%9B%94%EC%84%B8-%EB%B3%B4%EC%A6%9D%EA%B8%88-%EC%A7%80%EC%9B%90%EA%B8%88-%EB%88%84%EA%B0%80-%EB%B0%9B%EC%9D%84%EA%B9%8C-%EC%A1%B0%EA%B1%B4%EA%B3%BC-%EC%8B%A0%EC%B2%AD%EC%B2%98-%EC%B4%9D%EC%A0%95%EB%A6%AC.html</id>
@@ -237,13 +245,5 @@
     <published>2026-11-29T00:22:05+09:00</published>
     <updated>2026-11-29T00:22:05+09:00</updated>
     <summary type="text">핵심 요약 - 퇴근 후 1시간, 초기 비용 0원 가능한 7가지 부업만 엄선 - 시간과 수익 상한이 명확한 분야를 표로 비교 - '크몽, 라이브커머스, 배달, 강의, 클라우드' 중심 분석 - 당장 오늘 실행 가능한 행동 요령 제시 1시간, 어떻게 쪼개야 하</summary>
-  </entry>
-  <entry>
-    <id>https://obededom-hub.github.io/AI-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8-%EB%B9%8C%EB%93%9C-%EC%8B%9C%EA%B0%84-80%EB%B6%84-2%EB%B6%84-%EB%8B%A8%EC%B6%95-%EC%A7%84%EC%A7%9C-%EA%B0%80%EB%8A%A5%ED%95%9C%EA%B0%80.html</id>
-    <title>AI 에이전트 빌드 시간 80분 2분 단축, 진짜 가능한가?</title>
-    <link href="https://obededom-hub.github.io/AI-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8-%EB%B9%8C%EB%93%9C-%EC%8B%9C%EA%B0%84-80%EB%B6%84-2%EB%B6%84-%EB%8B%A8%EC%B6%95-%EC%A7%84%EC%A7%9C-%EA%B0%80%EB%8A%A5%ED%95%9C%EA%B0%80.html" rel="alternate"/>
-    <published>2026-11-28T18:18:09+09:00</published>
-    <updated>2026-11-28T18:18:09+09:00</updated>
-    <summary type="text">핵심 요약 - 구글의 오픈소스 기술 ABFS 활용으로 에이전트 빌드 시간이 80분 2분 단축됨 - 기존 시드/디(시)디 파이프라인 대비 처리 속도와 자원 효율이 크게 향상됨 - 개발자 반복 작업 감소로 생산성 증대 및 클라우드 비용 절감 효과 확인 - 복잡한 인프</summary>
   </entry>
 </feed>
