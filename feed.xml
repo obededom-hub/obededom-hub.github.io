@@ -2,17 +2,25 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://obededom-hub.github.io/</id>
   <title>TRENDLY</title>
-  <updated>2026-12-04T00:22:03+09:00</updated>
+  <updated>2026-12-04T06:08:46+09:00</updated>
   <link href="https://obededom-hub.github.io/" rel="alternate"/>
   <link href="https://obededom-hub.github.io/feed.xml" rel="self"/>
   <author><name>TRENDLY 편집부</name></author>
+  <entry>
+    <id>https://obededom-hub.github.io/%EB%B3%B4%ED%97%98%EB%A3%8C-%EC%A4%84%EC%9D%B4%EB%8A%94-%EB%B2%95-%EC%8B%A4%EC%86%90-%EC%9E%85%EC%9B%90-%EB%A7%8C%EA%B8%B0%ED%95%B4%EC%A7%80-%EC%A0%95%EB%A6%AC%ED%95%98%EB%A9%B4-%EC%96%BC%EB%A7%88.html</id>
+    <title>보험료 줄이는 법 실손 입원, 만기해지 정리하면 얼마?</title>
+    <link href="https://obededom-hub.github.io/%EB%B3%B4%ED%97%98%EB%A3%8C-%EC%A4%84%EC%9D%B4%EB%8A%94-%EB%B2%95-%EC%8B%A4%EC%86%90-%EC%9E%85%EC%9B%90-%EB%A7%8C%EA%B8%B0%ED%95%B4%EC%A7%80-%EC%A0%95%EB%A6%AC%ED%95%98%EB%A9%B4-%EC%96%BC%EB%A7%88.html" rel="alternate"/>
+    <published>2026-12-04T06:08:46+09:00</published>
+    <updated>2026-12-04T06:08:46+09:00</updated>
+    <summary type="text">## 핵심 요약 - 중복 가입된 종신·정기보험을 찾아 '만기해지'로 정리해 보험료를 낮춘다. - 실손보험은 입원·외래 구분 없이 자기부담금 비율과 한도액을 정확히 파악해야 한다. - 가입 당시 고지사항 누락은 계약 해지 및 보험금 지급 거부의 가장 큰 위험 요인이다.</summary>
+  </entry>
   <entry>
     <id>https://obededom-hub.github.io/%EB%8C%80%EC%B6%9C-%EA%B3%A0%EC%A0%95%EB%B3%80%EB%8F%99-%EA%B8%88%EB%A6%AC-%EC%B4%9D%EB%B9%84%EC%9A%A9-%EC%8B%9C%EB%AE%AC%EB%A0%88%EC%9D%B4%EC%85%98-%EC%96%B4%EB%96%A4-%EA%B2%8C-%EC%9C%A0%EB%A6%AC%ED%95%9C%EA%B0%80.html</id>
     <title>대출 고정변동 금리 총비용 시뮬레이션: 어떤 게 유리한가?</title>
     <link href="https://obededom-hub.github.io/%EB%8C%80%EC%B6%9C-%EA%B3%A0%EC%A0%95%EB%B3%80%EB%8F%99-%EA%B8%88%EB%A6%AC-%EC%B4%9D%EB%B9%84%EC%9A%A9-%EC%8B%9C%EB%AE%AC%EB%A0%88%EC%9D%B4%EC%85%98-%EC%96%B4%EB%96%A4-%EA%B2%8C-%EC%9C%A0%EB%A6%AC%ED%95%9C%EA%B0%80.html" rel="alternate"/>
     <published>2026-12-04T00:22:03+09:00</published>
     <updated>2026-12-04T00:22:03+09:00</updated>
-    <summary type="text">## 핵심 요약 - 대출 1억 원 기준 고정·변동 금리 이자 총비용 차이는 금리 추세에 따라 최대 수백만 원 발생함 - 금리 하락기엔 변동금리로 전환, 상승기엔 고정금리로 유지하는 전략이 유리함 - 중도상환수수료는 상환 기간과 방식에 따라 이자 절감액을 상쇄할 수 있어</summary>
+    <summary type="text">핵심 요약 - 대출 1억 원 기준 고정·변동 금리 이자 총비용 차이는 금리 추세에 따라 최대 수백만 원 발생함 - 금리 하락기엔 변동금리로 전환, 상승기엔 고정금리로 유지하는 전략이 유리함 - 중도상환수수료는 상환 기간과 방식에 따라 이자 절감액을 상쇄할 수 있어</summary>
   </entry>
   <entry>
     <id>https://obededom-hub.github.io/%EC%86%8C%EC%83%81%EA%B3%B5%EC%9D%B8-%EC%A7%80%EC%9B%90%EA%B8%88-%EB%A7%A4%EC%B6%9C-%EB%B6%80%EB%8B%B4%EA%B8%88-%EC%A7%80%EC%9B%90-%EA%B3%A0%EC%9A%A9%EC%9D%80-%EC%A7%80%EC%9B%90%EB%90%A0%EA%B9%8C.html</id>
@@ -237,13 +245,5 @@
     <published>2026-11-29T00:23:03+09:00</published>
     <updated>2026-11-29T00:23:03+09:00</updated>
     <summary type="text">삼성전자 배당금 잔치 이재용 9천만주 수령액 핵심 요약 - 이재용 회장은 삼성전자의 9천만 주 이상을 보유해 연간 수천억 원의 배당금을 수령한다. - 단순 현금 수령을 넘어, 이 자금은 인수합병 및 신사업 투자 재원으로 적극 활용된다. - 주주 친화 정책 강</summary>
-  </entry>
-  <entry>
-    <id>https://obededom-hub.github.io/%EA%B0%95%EC%9B%90%EC%98%81%EB%8F%99-%EC%A0%9C%EC%A3%BC-%EB%B9%84-%EB%82%B4%EB%A6%B4-%EA%B0%80%EB%8A%A5%EC%84%B1-%EB%86%92%EC%9C%BC%EB%A9%B4-%EC%97%AC%ED%96%89-%EB%8C%80%EC%95%88%EC%9D%80.html</id>
-    <title>강원영동, 제주 비 내릴 가능성 높으면 여행 대안은?</title>
-    <link href="https://obededom-hub.github.io/%EA%B0%95%EC%9B%90%EC%98%81%EB%8F%99-%EC%A0%9C%EC%A3%BC-%EB%B9%84-%EB%82%B4%EB%A6%B4-%EA%B0%80%EB%8A%A5%EC%84%B1-%EB%86%92%EC%9C%BC%EB%A9%B4-%EC%97%AC%ED%96%89-%EB%8C%80%EC%95%88%EC%9D%80.html" rel="alternate"/>
-    <published>2026-11-29T00:22:43+09:00</published>
-    <updated>2026-11-29T00:22:43+09:00</updated>
-    <summary type="text">핵심 요약 - 강원 영동과 제주에 비가 올 경우 야외 활동 중심의 일정을 즉시 수정해야 합니다. - 실내 전시관, 대형 카페, 혹은 근교의 대체 여행지로 이동하는 것이 효율적입니다. - 기상 앱 실시간 확인과 차량 이동 경로 재설정이 빗길 사고를 예방합니다.</summary>
   </entry>
 </feed>
