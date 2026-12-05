@@ -19,21 +19,26 @@
 
 </head>
 <body>
+<a class="skip" href="#main">본문 바로가기</a>
 <header class="site-header">
-  <div class="wrap">
-    <div class="header-row">
-      <a class="brand" href="/">TRENDLY</a>
-      
+  <div class="wrap header-row">
+    <a class="brand" href="/">TRENDLY</a>
+    
     <nav class="nav">
       <a href="/">홈</a>
       <a href="/category/welfare.html">정부지원·복지</a><a href="/category/finance.html">금융·재테크</a><a href="/category/health.html">건강·의료</a><a href="/category/life.html">생활·IT</a><a href="/category/issue.html">이슈·트렌드</a>
       <a href="/about.html">소개</a>
     </nav>
-    </div>
-    <p class="tagline">지금 한국에서 뜨는 이야기, 매일 자동으로</p>
+    <button class="search-btn" type="button" aria-label="글 검색" aria-expanded="false">검색</button>
   </div>
+  <div class="search-panel" hidden>
+    <div class="wrap"><input type="search" id="q" placeholder="제목·주제로 찾기 (예: 육아휴직, 적금)" autocomplete="off" aria-label="검색어">
+    <ul class="search-results" aria-live="polite"></ul></div>
+  </div>
+  <div class="progress" aria-hidden="true"><span></span></div>
 </header>
-<main class="wrap">
+<p class="wrap tagline">지금 한국에서 뜨는 이야기, 매일 자동으로</p>
+<main class="wrap" id="main">
 <section class="page-static"><h1>소개</h1>
 <p>TRENDLY은 지금 한국에서 뜨는 주제 — 경제, IT, 라이프스타일, 문화 등을
 모아 정보성 글로 정리하는 자동 발행 매체입니다.</p>
@@ -48,6 +53,7 @@ AI가 선별·정리한 정보 요약임을 알립니다.</p>
 </ul>
 <p>콘텐츠 수정·제안이나 제휴 문의는 <a href="/contact.html">문의 페이지</a>를 이용해 주세요.</p>
 </section></main>
+<button class="to-top" type="button" aria-label="맨 위로">↑</button>
 <footer class="site-footer">
   <div class="wrap">
     <p>© 2026 TRENDLY · TRENDLY 편집부</p>
@@ -56,7 +62,8 @@ AI가 선별·정리한 정보 요약임을 알립니다.</p>
   </div>
 </footer>
 <script>
-window.generatedAt = "2026-12-05T21:42:36.228616";
+window.generatedAt = "2026-12-05T22:01:06.407289";
 </script>
+<script src="/ui.js" defer></script>
 </body>
 </html>

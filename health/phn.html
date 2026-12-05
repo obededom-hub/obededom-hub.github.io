@@ -19,21 +19,26 @@
 
 </head>
 <body>
+<a class="skip" href="#main">본문 바로가기</a>
 <header class="site-header">
-  <div class="wrap">
-    <div class="header-row">
-      <a class="brand" href="/">TRENDLY</a>
-      
+  <div class="wrap header-row">
+    <a class="brand" href="/">TRENDLY</a>
+    
     <nav class="nav">
       <a href="/">홈</a>
       <a href="/category/welfare.html">정부지원·복지</a><a href="/category/finance.html">금융·재테크</a><a href="/category/health.html">건강·의료</a><a href="/category/life.html">생활·IT</a><a href="/category/issue.html">이슈·트렌드</a>
       <a href="/about.html">소개</a>
     </nav>
-    </div>
-    <p class="tagline">지금 한국에서 뜨는 이야기, 매일 자동으로</p>
+    <button class="search-btn" type="button" aria-label="글 검색" aria-expanded="false">검색</button>
   </div>
+  <div class="search-panel" hidden>
+    <div class="wrap"><input type="search" id="q" placeholder="제목·주제로 찾기 (예: 육아휴직, 적금)" autocomplete="off" aria-label="검색어">
+    <ul class="search-results" aria-live="polite"></ul></div>
+  </div>
+  <div class="progress" aria-hidden="true"><span></span></div>
 </header>
-<main class="wrap">
+<p class="wrap tagline">지금 한국에서 뜨는 이야기, 매일 자동으로</p>
+<main class="wrap" id="main">
 <section class="page-static series-page">
 <h1>대상포진 후 신경통, 9년째 관리 중</h1>
 <p class="series-tagline">대상포진 후유증(대상포진 후 신경통, PHN) 치료·시술·일상 관리 시리즈. 9년째 치료 중인 사람의 실용 기록.</p>
@@ -49,6 +54,7 @@
 </section>
 <div class="series-upcoming"><span class="series-no">EP4</span><h3>대상포진 후 신경통, 냉찜질·온찜질·마사지 뭐가 좋은가 — 집에서 할 수 있는 자기 관리 7가지</h3><p>발행 예정 — 매주 1편씩 연재</p></div><div class="series-upcoming"><span class="series-no">EP5</span><h3>대상포진 후 신경통 시술 — 신경차단·신경블로킹·경막외 주사, 어떤 시술이 나에게 맞는가</h3><p>발행 예정 — 매주 1편씩 연재</p></div><div class="series-upcoming"><span class="series-no">EP6</span><h3>대상포진 후 신경통, 9년째인데 호전될까 — 만성 신경통의 경과와 '통증 재분류'</h3><p>발행 예정 — 매주 1편씩 연재</p></div><div class="series-upcoming"><span class="series-no">EP7</span><h3>대상포진 후 신경통과 우울·불안 — 통증이 감정을 바꾸고 감정이 통증을 키운다</h3><p>발행 예정 — 매주 1편씩 연재</p></div>
 <span class="adsbygoogle ad-auto-anchor" data-ad-position="series" style="display:block;min-height:0" role="complementary" aria-label="광고"></span></main>
+<button class="to-top" type="button" aria-label="맨 위로">↑</button>
 <footer class="site-footer">
   <div class="wrap">
     <p>© 2026 TRENDLY · TRENDLY 편집부</p>
@@ -57,7 +63,8 @@
   </div>
 </footer>
 <script>
-window.generatedAt = "2026-12-05T21:42:36.228840";
+window.generatedAt = "2026-12-05T22:01:06.407491";
 </script>
+<script src="/ui.js" defer></script>
 </body>
 </html>

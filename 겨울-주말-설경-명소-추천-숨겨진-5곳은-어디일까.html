@@ -23,34 +23,40 @@
 
 </head>
 <body>
+<a class="skip" href="#main">본문 바로가기</a>
 <header class="site-header">
-  <div class="wrap">
-    <div class="header-row">
-      <a class="brand" href="/">TRENDLY</a>
-      
+  <div class="wrap header-row">
+    <a class="brand" href="/">TRENDLY</a>
+    
     <nav class="nav">
       <a href="/">홈</a>
       <a href="/category/welfare.html">정부지원·복지</a><a href="/category/finance.html">금융·재테크</a><a href="/category/health.html">건강·의료</a><a href="/category/life.html">생활·IT</a><a href="/category/issue.html">이슈·트렌드</a>
       <a href="/about.html">소개</a>
     </nav>
-    </div>
-    <p class="tagline">지금 한국에서 뜨는 이야기, 매일 자동으로</p>
+    <button class="search-btn" type="button" aria-label="글 검색" aria-expanded="false">검색</button>
   </div>
+  <div class="search-panel" hidden>
+    <div class="wrap"><input type="search" id="q" placeholder="제목·주제로 찾기 (예: 육아휴직, 적금)" autocomplete="off" aria-label="검색어">
+    <ul class="search-results" aria-live="polite"></ul></div>
+  </div>
+  <div class="progress" aria-hidden="true"><span></span></div>
 </header>
-<main class="wrap">
+<p class="wrap tagline">지금 한국에서 뜨는 이야기, 매일 자동으로</p>
+<main class="wrap" id="main">
 <article>
   <nav class="crumbs" aria-label="현재 위치"><a href="/">홈</a> › <a href="/category/issue.html">이슈·트렌드</a> › <span>겨울 주말 설경 명소 추천, 숨겨진 5곳은 어디일까?</span></nav>
   <h1 class="post-title">겨울 주말 설경 명소 추천, 숨겨진 5곳은 어디일까?</h1>
   <div class="post-meta"><time datetime="2026-11-21T06:10:57+09:00">2026-11-21 06:10</time> · TRENDLY 편집부</div>
+  <nav class="outline" aria-label="이 글의 구성"><p class="outline-h">이 글의 구성<small>본문 3개 주제 · 읽는 시간 약 3분</small></p><ol class="parts"><li class="part intro"><span class="tag">서론</span><ol><li><a href="#intro">핵심 요약</a></li></ol></li><li class="part body"><span class="tag">본론</span><ol><li><a href="#h-1">서울 근교 당일치기 가능한 설경 명소 5선</a></li><li><a href="#h-2">사진 명소와 방문 팁</a></li><li><a href="#h-3">안전 수칙 및 교통 상황 대비 가이드</a></li></ol></li><li class="part end"><span class="tag">결론</span><ol><li><a href="#sources">관련 정보 · 출처</a></li></ol></li></ol></nav>
   <figure class="hero"><img src="/겨울-주말-설경-명소-추천-숨겨진-5곳은-어디일까.png" alt="겨울 주말 설경 명소 추천, 숨겨진 5곳은 어디일까?" loading="lazy"></figure>
   <span class="adsbygoogle ad-auto-anchor" data-ad-position="top" style="display:block;min-height:0" role="complementary" aria-label="광고"></span>
-  <div class="post-body"><section class="tldr"><h2 class="tldr-title">📌 핵심 요약</h2><ul class="tldr-list"><li>겨울 주말의 설경은 도시의 번잡함을 잠시 잊게 만드는 특별한 경험입니다.</li><li>하지만 막상 가볼 곳을 찾다 보면 차량 정체나 주차 문제로 발길을 돌리는 경우가 많죠.</li><li>이에 서울에서 1시간 이내, 혹은 1시간 30분 이내면 도착할 수 있는 당일치기 명소 다섯 곳을 엄선했습니다.</li></ul></section><h2 class="sec-title">서울 근교 당일치기 가능한 설경 명소 5선</h2><p>겨울 주말의 설경은 도시의 번잡함을 잠시 잊게 만드는 특별한 경험입니다. 하지만 막상 가볼 곳을 찾다 보면 차량 정체나 주차 문제로 발길을 돌리는 경우가 많죠. 이에 서울에서 1시간 이내, 혹은 1시간 30분 이내면 도착할 수 있는 당일치기 명소 다섯 곳을 엄선했습니다.</p><p>가장 먼저 추천할 곳은 남이섬 입니다. 겨울철 남이섬은 눈 덮인 갈대밭과 고요한 호수가 어우러져 사진 명소로 유명합니다. 유람선 이용 시에는 미리 예약 시스템을 확인해야 대기 시간을 줄일 수 있습니다. 두 번째는 양평 두물머리 입니다. 한강과 임진강이 합류하는 지점으로, 안개 낀 아침과 눈이 함께하면수묵화 같은 풍경을 즐길 수 있습니다. 세 번째는 포천 아트밸리 로, 폐광장을 리모델링한 공간에 눈이 쌓이면 이국적인 분위기가 자아납니다. 네 번째는 가평 자라섬 으로, 넓은 잔디밭에 눈이 내려앉으면 스케이트장 대신 자연 스노우파크가 됩니다. 마지막으로 의왕 왕실민속박물관 인근의 국립중앙박물관 앞마당이나 덕양산 중턱 전망대도 서울 도심에서 가까워 접근성이 뛰어납니다.</p><p>각 장소별 방문 팁을 요약하면 다음과 같습니다.
+  <div class="post-body"><section id="intro" class="tldr"><h2 class="tldr-title">📌 핵심 요약</h2><ul class="tldr-list"><li>겨울 주말의 설경은 도시의 번잡함을 잠시 잊게 만드는 특별한 경험입니다.</li><li>하지만 막상 가볼 곳을 찾다 보면 차량 정체나 주차 문제로 발길을 돌리는 경우가 많죠.</li><li>이에 서울에서 1시간 이내, 혹은 1시간 30분 이내면 도착할 수 있는 당일치기 명소 다섯 곳을 엄선했습니다.</li></ul></section><h2 id="h-1" class="sec-title">서울 근교 당일치기 가능한 설경 명소 5선</h2><p>겨울 주말의 설경은 도시의 번잡함을 잠시 잊게 만드는 특별한 경험입니다. 하지만 막상 가볼 곳을 찾다 보면 차량 정체나 주차 문제로 발길을 돌리는 경우가 많죠. 이에 서울에서 1시간 이내, 혹은 1시간 30분 이내면 도착할 수 있는 당일치기 명소 다섯 곳을 엄선했습니다.</p><p>가장 먼저 추천할 곳은 남이섬 입니다. 겨울철 남이섬은 눈 덮인 갈대밭과 고요한 호수가 어우러져 사진 명소로 유명합니다. 유람선 이용 시에는 미리 예약 시스템을 확인해야 대기 시간을 줄일 수 있습니다. 두 번째는 양평 두물머리 입니다. 한강과 임진강이 합류하는 지점으로, 안개 낀 아침과 눈이 함께하면수묵화 같은 풍경을 즐길 수 있습니다. 세 번째는 포천 아트밸리 로, 폐광장을 리모델링한 공간에 눈이 쌓이면 이국적인 분위기가 자아납니다. 네 번째는 가평 자라섬 으로, 넓은 잔디밭에 눈이 내려앉으면 스케이트장 대신 자연 스노우파크가 됩니다. 마지막으로 의왕 왕실민속박물관 인근의 국립중앙박물관 앞마당이나 덕양산 중턱 전망대도 서울 도심에서 가까워 접근성이 뛰어납니다.</p><p>각 장소별 방문 팁을 요약하면 다음과 같습니다.
 - 남이섬 : 유람선 운항 시간을 체크하고, 보온 장비를 꼭 준비하세요.
 - 두물머리 : 일출이나 일몰 시간대 방문 시 사진 촬영에 유리합니다.
 - 아트밸리 : 실내 전시관도 함께 관람 가능하여 추위 피난처로 좋습니다.
 - 자라섬 : 넓은 공간 특성상 가족 단위 방문객에게 적합합니다.
-- 덕양산 : 등산 경험이 적다면 중턱까지만 안전하게 올라가세요.</p><h2 class="sec-title">사진 명소와 방문 팁</h2><p>설경을 사진으로 담을 때는 단순히 눈이 쌓인 풍경을 찍는 것보다, 대비와 색감을 활용해야 합니다. 예를 들어 남이섬의 갈대밭에서는 눈의 하얀색과 갈대의 갈색이 조화를 이루는 구도를 잡는 것이 좋습니다. 두물머리에서는 물 위에 떠 있는 눈 결정과 안개가 자욱한 강물을 함께 담으면 공간의 깊이를 살릴 수 있습니다. 방문 팁으로, 주말 오전 10시 전후가 차량 혼잡을 피하면서도 빛이 좋은 시간대입니다. 또한, 카메라 렌즈가 서리 낄 수 있으므로 렌즈 히터나 핫팩을 챙기는 것이 현명합니다.</p><h2 class="sec-title">안전 수칙 및 교통 상황 대비 가이드</h2><p>설경 명소 방문 시 가장 중요한 것은 안전입니다. 빙판길 사고를 예방하려면 아이젠이나 스파이크를 착용하고, 미끄러지지 않는 신발을 신어야 합니다. 산행 시에는 반드시 기상 상황을 사전에 확인하고, 날씨가 급변할 경우 즉시 하산하는 결단을 내려야 합니다. 교통 상황 대비로, 주말 오전 9시부터 오후 2시까지 주요 도로가 혼잡할 수 있으므로 출발 시간을 조정하거나 대중교통을 병행하는 것이 좋습니다. 각 지역 주차장은 조기 마감될 가능성이 높으므로, 사전에 공영주차장 위치를 검색해 두는 것이 현명한 선택입니다.</p><p>즐거운 주말 설경 여행이 되기를 바랍니다.</p>
-<div class="related-info" role="complementary" aria-label="관련 정보">
+- 덕양산 : 등산 경험이 적다면 중턱까지만 안전하게 올라가세요.</p><h2 id="h-2" class="sec-title">사진 명소와 방문 팁</h2><p>설경을 사진으로 담을 때는 단순히 눈이 쌓인 풍경을 찍는 것보다, 대비와 색감을 활용해야 합니다. 예를 들어 남이섬의 갈대밭에서는 눈의 하얀색과 갈대의 갈색이 조화를 이루는 구도를 잡는 것이 좋습니다. 두물머리에서는 물 위에 떠 있는 눈 결정과 안개가 자욱한 강물을 함께 담으면 공간의 깊이를 살릴 수 있습니다. 방문 팁으로, 주말 오전 10시 전후가 차량 혼잡을 피하면서도 빛이 좋은 시간대입니다. 또한, 카메라 렌즈가 서리 낄 수 있으므로 렌즈 히터나 핫팩을 챙기는 것이 현명합니다.</p><h2 id="h-3" class="sec-title">안전 수칙 및 교통 상황 대비 가이드</h2><p>설경 명소 방문 시 가장 중요한 것은 안전입니다. 빙판길 사고를 예방하려면 아이젠이나 스파이크를 착용하고, 미끄러지지 않는 신발을 신어야 합니다. 산행 시에는 반드시 기상 상황을 사전에 확인하고, 날씨가 급변할 경우 즉시 하산하는 결단을 내려야 합니다. 교통 상황 대비로, 주말 오전 9시부터 오후 2시까지 주요 도로가 혼잡할 수 있으므로 출발 시간을 조정하거나 대중교통을 병행하는 것이 좋습니다. 각 지역 주차장은 조기 마감될 가능성이 높으므로, 사전에 공영주차장 위치를 검색해 두는 것이 현명한 선택입니다.</p><p>즐거운 주말 설경 여행이 되기를 바랍니다.</p>
+<div id="sources" class="related-info" role="complementary" aria-label="관련 정보">
   <h2>🔗 관련 정보 · 더 자세한 곳</h2>
   <p>이 글은 요약·안내이며, 아래 공식/권위성 출처에서 더 정확한 정보를 확인하세요.</p>
   <ul><li><a href="https://www.weather.go.kr" target="_blank" rel="noopener">기상청</a></li><li><a href="https://www.weather.go.kr/w/forecast/midterm-daily/short-term" target="_blank" rel="noopener">기상청 단기예보</a></li><li><a href="https://www.google.com/search?q=겨울+주말+설경+명소+추천+숨겨진+5곳은+어디일까" target="_blank" rel="noopener">이 주제 더 자세히 (구글 검색)</a></li></ul>
@@ -63,6 +69,7 @@
   <p class="related-note">👉 다른 핫이슈를 보고 싶다면 <a href="/">홈</a>으로.</p>
   <span class="adsbygoogle ad-auto-anchor" data-ad-position="bottom" style="display:block;min-height:0" role="complementary" aria-label="광고"></span>
 </article></main>
+<button class="to-top" type="button" aria-label="맨 위로">↑</button>
 <footer class="site-footer">
   <div class="wrap">
     <p>© 2026 TRENDLY · TRENDLY 편집부</p>
@@ -71,7 +78,8 @@
   </div>
 </footer>
 <script>
-window.generatedAt = "2026-12-05T21:42:35.802320";
+window.generatedAt = "2026-12-05T22:01:05.997920";
 </script>
+<script src="/ui.js" defer></script>
 </body>
 </html>
