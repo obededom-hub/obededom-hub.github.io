@@ -2,17 +2,25 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://obededom-hub.github.io/</id>
   <title>TRENDLY</title>
-  <updated>2026-12-05T06:06:59+09:00</updated>
+  <updated>2026-12-05T12:11:54+09:00</updated>
   <link href="https://obededom-hub.github.io/" rel="alternate"/>
   <link href="https://obededom-hub.github.io/feed.xml" rel="self"/>
   <author><name>TRENDLY 편집부</name></author>
+  <entry>
+    <id>https://obededom-hub.github.io/%EB%B6%80%EB%8F%99%EC%82%B0-%EC%A2%85%EB%B6%80%EC%84%B8-%EC%96%91%EB%8F%84%EC%84%B8-%EC%A0%88%EA%B0%90-%EC%96%B4%EB%96%A4-%EC%98%88%EC%99%B8-%EC%9A%94%EA%B1%B4%EC%9D%B4-%EC%88%A8%EC%96%B4-%EC%9E%88%EC%9D%84%EA%B9%8C.html</id>
+    <title>부동산 종부세 양도세 절감, 어떤 예외 요건이 숨어 있을까?</title>
+    <link href="https://obededom-hub.github.io/%EB%B6%80%EB%8F%99%EC%82%B0-%EC%A2%85%EB%B6%80%EC%84%B8-%EC%96%91%EB%8F%84%EC%84%B8-%EC%A0%88%EA%B0%90-%EC%96%B4%EB%96%A4-%EC%98%88%EC%99%B8-%EC%9A%94%EA%B1%B4%EC%9D%B4-%EC%88%A8%EC%96%B4-%EC%9E%88%EC%9D%84%EA%B9%8C.html" rel="alternate"/>
+    <published>2026-12-05T12:11:54+09:00</published>
+    <updated>2026-12-05T12:11:54+09:00</updated>
+    <summary type="text">## 핵심 요약 - 1주택자는 종부세 부담이 적지만, 다주택자는 세율이 급격히 상승한다. - 장기보유특별공제와 생애최초주택공제가 실질적인 절감 핵심이다. - 취득세 중과 요건과 신고 시기를 놓치면 가산세 부담이 커진다. - 국세청 기준에 맞춰 개인 상황별 자가 계산이</summary>
+  </entry>
   <entry>
     <id>https://obededom-hub.github.io/%EB%B0%B0%EB%8B%B9%EC%84%B1%ED%96%A5%EC%9C%BC%EB%A1%9C-%EB%B0%B0%EB%8B%B9%EC%A3%BC-%EA%B3%A0%EB%A5%B4%EB%8A%94-%EB%B2%95-%EC%97%B0%EC%86%8D-%EC%A6%9D%EA%B0%90-%EA%B8%B0%EC%A4%80%EC%9D%80.html</id>
     <title>배당성향으로 배당주 고르는 법, 연속 증감 기준은?</title>
     <link href="https://obededom-hub.github.io/%EB%B0%B0%EB%8B%B9%EC%84%B1%ED%96%A5%EC%9C%BC%EB%A1%9C-%EB%B0%B0%EB%8B%B9%EC%A3%BC-%EA%B3%A0%EB%A5%B4%EB%8A%94-%EB%B2%95-%EC%97%B0%EC%86%8D-%EC%A6%9D%EA%B0%90-%EA%B8%B0%EC%A4%80%EC%9D%80.html" rel="alternate"/>
     <published>2026-12-05T06:06:59+09:00</published>
     <updated>2026-12-05T06:06:59+09:00</updated>
-    <summary type="text">## 핵심 요약 - 배당률 5% 이상 고배당주만 쫓으면 주가 하락으로 손해볼 수 있다. - 배당성향과 주주환원율을 함께 봐야 배당의 지속성을 판단한다. - 배당소득은 종합소득 합산 시 불이익이 있으니 분리과세 요건 확인해야 한다. ## 📊 배당주 필터링 기준 배당주</summary>
+    <summary type="text">핵심 요약 - 배당률 5% 이상 고배당주만 쫓으면 주가 하락으로 손해볼 수 있다. - 배당성향과 주주환원율을 함께 봐야 배당의 지속성을 판단한다. - 배당소득은 종합소득 합산 시 불이익이 있으니 분리과세 요건 확인해야 한다. 📊 배당주 필터링 기준 배당주</summary>
   </entry>
   <entry>
     <id>https://obededom-hub.github.io/%EC%B9%B4%EB%93%9C-%ED%95%9C%EB%8F%84-%EA%B4%80%EB%A6%AC%EB%A1%9C-%EC%8B%A0%EC%9A%A9%EC%A0%90%EC%88%98-%EC%98%AC%EB%A6%AC%EB%8A%94-%EB%B2%95-%EC%97%B0%EC%B2%B4-%EB%8C%80%EB%B6%80-%EC%A3%BC%EC%9D%98.html</id>
@@ -237,13 +245,5 @@
     <published>2026-11-29T12:12:47+09:00</published>
     <updated>2026-11-29T12:12:47+09:00</updated>
     <summary type="text">핵심 요약 - 구글 시트에 내장된 제미나이 AI로 데이터 분석 및 자동화가 가능해졌다. - 코딩 지식 없이 10분 내외로 업무 프로토타입을 구축할 수 있다. - 직장인을 위한 무료 AI 도구 12가지 실전 팁으로 업무 효율을 극대화한다. 🚀 구글 시트의 A</summary>
-  </entry>
-  <entry>
-    <id>https://obededom-hub.github.io/2026-%EB%B6%80%EB%8F%99%EC%82%B0-%EC%8B%9C%EC%9E%A5-%EC%A0%84%EB%A7%9D-%EA%B8%88%EB%A6%AC-%EB%8F%99%EA%B2%B0-%EC%8B%9C-%EC%A7%84%EC%A7%9C-%EB%B3%80%EC%88%98%EB%8A%94.html</id>
-    <title>2026 부동산 시장 전망, 금리 동결 시 진짜 변수는?</title>
-    <link href="https://obededom-hub.github.io/2026-%EB%B6%80%EB%8F%99%EC%82%B0-%EC%8B%9C%EC%9E%A5-%EC%A0%84%EB%A7%9D-%EA%B8%88%EB%A6%AC-%EB%8F%99%EA%B2%B0-%EC%8B%9C-%EC%A7%84%EC%A7%9C-%EB%B3%80%EC%88%98%EB%8A%94.html" rel="alternate"/>
-    <published>2026-11-29T12:12:29+09:00</published>
-    <updated>2026-11-29T12:12:29+09:00</updated>
-    <summary type="text">2026 부동산 시장 전망 금리 동결 핵심 요약 - 금리 동결기에 수요자는 고정금리 활용, 투자자는 수익률 재검토 필요 - 수도권과 지방 간 아파트 시세 격차 확대 및 변동성 차이 존재 - 레버리지 확대보다 현금 흐름 안정화 및 리스크 관리가 핵심 전략</summary>
   </entry>
 </feed>
