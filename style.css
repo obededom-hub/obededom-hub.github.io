@@ -94,6 +94,18 @@ main{padding:28px 0 40px}
 .series-upcoming p{margin:0;color:#94a3b8;font-size:.85rem}
 .card .series-no{margin:0 0 8px}
 /* 관련 정보(권위성 링크) */
+.answer-box{margin:14px 0 18px;padding:14px 18px;background:#eef7f2;border:1px solid #cfe5d8;border-radius:12px}
+.answer-box p{margin:0}
+.toc{margin:0 0 18px;padding:12px 18px;border:1px solid var(--line);border-radius:12px;background:#fff;font-size:.95rem}
+.toc ol{margin:0;padding-left:1.3em}
+.toc a{color:var(--brand);text-decoration:none}
+.post-body section{scroll-margin-top:16px}
+ul.check{list-style:none;padding-left:0}
+ul.check li{padding-left:1.6em;position:relative}
+ul.check li:before{content:"¹3";position:absolute;left:0;color:var(--brand);font-weight:700}
+.checklist{margin:28px 0;padding:14px 18px;border:1px dashed #b9d6c5;border-radius:12px}
+.faq h3{font-size:1.02rem;margin:18px 0 6px}
+sup.cite a{color:var(--brand);text-decoration:none;font-size:.75em;margin-left:1px}
 .related-info{margin:30px 0;padding:18px 20px;background:#f5f9f6;border:1px solid #d5e2d8;border-left:5px solid #0a7d4f;border-radius:12px}
 .related-info h2{margin:0 0 8px;font-size:1.05rem}
 .related-info p{margin:0 0 10px;color:#444;font-size:.9rem}
