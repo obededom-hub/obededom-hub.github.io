@@ -4,12 +4,14 @@ Disallow: /trendly-kor/
 
 User-agent: Googlebot
 Allow: /
+Disallow: /trendly-kor/
 
 User-agent: Mediapartners-Google
 Allow: /
 
 User-agent: Yeti
 Allow: /
+Disallow: /trendly-kor/
 
 Sitemap: https://obededom-hub.github.io/sitemap_index.xml
 Sitemap: https://obededom-hub.github.io/sitemap.xml
