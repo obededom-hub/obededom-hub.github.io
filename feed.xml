@@ -2,10 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://obededom-hub.github.io/</id>
   <title>TRENDLY</title>
-  <updated>2026-12-04T18:17:13+09:00</updated>
+  <updated>2026-12-06T12:24:00+09:00</updated>
   <link href="https://obededom-hub.github.io/" rel="alternate"/>
   <link href="https://obededom-hub.github.io/feed.xml" rel="self"/>
   <author><name>TRENDLY 편집부</name></author>
+  <entry>
+    <id>https://obededom-hub.github.io/%EC%9D%80%EB%A7%88%EC%95%84%ED%8C%8C%ED%8A%B8-%EC%9E%AC%EA%B1%B4%EC%B6%95-%EC%A7%80%EC%97%B0-%EC%9B%90%EC%9D%B8-%EC%82%AC%EC%97%85%EC%84%B1-%EB%B6%80%EC%A1%B1%EA%B3%BC-%ED%96%89%EC%A0%95-%EC%A0%88%EC%B0%A8-%ED%98%84%ED%99%A9.html</id>
+    <title>은마아파트 재건축 지연 원인: 사업성 부족과 행정 절차 현황</title>
+    <link href="https://obededom-hub.github.io/%EC%9D%80%EB%A7%88%EC%95%84%ED%8C%8C%ED%8A%B8-%EC%9E%AC%EA%B1%B4%EC%B6%95-%EC%A7%80%EC%97%B0-%EC%9B%90%EC%9D%B8-%EC%82%AC%EC%97%85%EC%84%B1-%EB%B6%80%EC%A1%B1%EA%B3%BC-%ED%96%89%EC%A0%95-%EC%A0%88%EC%B0%A8-%ED%98%84%ED%99%A9.html" rel="alternate"/>
+    <published>2026-12-06T12:24:00+09:00</published>
+    <updated>2026-12-06T12:24:00+09:00</updated>
+    <summary type="text">은마아파트 재건축 지연의 핵심 원인은 일반분양 세대 수가 적어 발생하는 분담금 부담과 조합 내 의견 통합 실패입니다. 정비계획안이 서울시에서 4번 이상 반려된 이력은 제도적 장벽을 보여줍니다. 2026년 9월 기준 사업시행계획인가 이후 후속 절차 점검</summary>
+  </entry>
   <entry>
     <id>https://obededom-hub.github.io/%ED%87%B4%EA%B7%BC-%ED%9B%84-1%EC%8B%9C%EA%B0%84-%EB%B6%80%EC%97%85-7%EA%B0%80%EC%A7%80-%EC%A7%84%EC%A7%9C-%EA%B0%80%EB%8A%A5%ED%95%9C-%ED%98%84%EC%8B%A4%EC%A0%81%EC%9D%B8-%EC%84%A0%ED%83%9D.html</id>
     <title>퇴근 후 1시간 부업 7가지, 진짜 가능한 현실적인 선택</title>
@@ -237,13 +245,5 @@
     <published>2026-11-22T00:22:44+09:00</published>
     <updated>2026-11-22T00:22:44+09:00</updated>
     <summary type="text">핵심 요약 - 컬리 큐레이터 1만 699명 개인정보 유출 사실 공식 확인 - 주민등록번호 등 민감정보 노출로 2차 피해 우려 - 개인정보보호법 위반으로 과징금 및 형사처벌 진행 - 개인은 즉시 비밀번호 변경 및 부정 사용 모니터링 필수 🚨 사고 개요 및 노</summary>
-  </entry>
-  <entry>
-    <id>https://obededom-hub.github.io/%ED%95%9C%EB%AF%B8-%EC%A0%84%EC%9E%91%EA%B6%8C-%EC%A0%84%ED%99%98-%EC%99%9C-%EC%A7%80%EA%B8%88-%EC%8B%A0%EC%A4%91%EB%A1%A0%EC%9D%B4-%EA%B1%B0%EC%84%B8%EC%A7%80%EB%8A%94-%EA%B1%B8%EA%B9%8C.html</id>
-    <title>한미 전작권 전환, 왜 지금 신중론이 거세지는 걸까?</title>
-    <link href="https://obededom-hub.github.io/%ED%95%9C%EB%AF%B8-%EC%A0%84%EC%9E%91%EA%B6%8C-%EC%A0%84%ED%99%98-%EC%99%9C-%EC%A7%80%EA%B8%88-%EC%8B%A0%EC%A4%91%EB%A1%A0%EC%9D%B4-%EA%B1%B0%EC%84%B8%EC%A7%80%EB%8A%94-%EA%B1%B8%EA%B9%8C.html" rel="alternate"/>
-    <published>2026-11-21T12:17:41+09:00</published>
-    <updated>2026-11-21T12:17:41+09:00</updated>
-    <summary type="text">한미 전작권 전환 신중론: 안보 딜레마와 그 해법 한미 연합방위태세의 핵심인 전시작전통제권(전작권) 전환 문제는 여전히 한국 안보의 최대 화두 중 하나입니다. 미국은 북한의 핵·미사일 위협 고도화와 역내 안보 환경의 복잡성을 이유로 전환에 대해 신중론을 견지하고</summary>
   </entry>
 </feed>
