@@ -2,10 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://obededom-hub.github.io/</id>
   <title>TRENDLY</title>
-  <updated>2026-12-06T12:24:00+09:00</updated>
+  <updated>2026-12-06T18:33:55+09:00</updated>
   <link href="https://obededom-hub.github.io/" rel="alternate"/>
   <link href="https://obededom-hub.github.io/feed.xml" rel="self"/>
   <author><name>TRENDLY 편집부</name></author>
+  <entry>
+    <id>https://obededom-hub.github.io/%EC%A0%95%EB%B6%8024-%EB%93%B1%EB%B3%B8-%EB%B0%9C%EA%B8%89-%EA%B0%84%ED%8E%B8%EC%9D%B8%EC%A6%9D-%EC%A0%88%EC%B0%A8%EC%99%80-%EC%9E%AC%EC%A7%81%EC%A6%9D%EB%AA%85%EC%84%9C-%EB%8C%80%EC%B2%B4%EC%9A%A9-%EB%8F%84%EC%9E%A5-%ED%99%95%EC%9D%B8.html</id>
+    <title>정부24 등본 발급: 간편인증 절차와 재직증명서 대체용 도장 확인</title>
+    <link href="https://obededom-hub.github.io/%EC%A0%95%EB%B6%8024-%EB%93%B1%EB%B3%B8-%EB%B0%9C%EA%B8%89-%EA%B0%84%ED%8E%B8%EC%9D%B8%EC%A6%9D-%EC%A0%88%EC%B0%A8%EC%99%80-%EC%9E%AC%EC%A7%81%EC%A6%9D%EB%AA%85%EC%84%9C-%EB%8C%80%EC%B2%B4%EC%9A%A9-%EB%8F%84%EC%9E%A5-%ED%99%95%EC%9D%B8.html" rel="alternate"/>
+    <published>2026-12-06T18:33:55+09:00</published>
+    <updated>2026-12-06T18:33:55+09:00</updated>
+    <summary type="text">정부24에서 주민등록등본을 간편인증으로 무료로 발급하고 PDF로 출력하는 절차와 도장 포함 여부, 수수료 정보를 정리하여 재직증명서 대체 사용 가능 여부를 안내한다.</summary>
+  </entry>
   <entry>
     <id>https://obededom-hub.github.io/%EC%9D%80%EB%A7%88%EC%95%84%ED%8C%8C%ED%8A%B8-%EC%9E%AC%EA%B1%B4%EC%B6%95-%EC%A7%80%EC%97%B0-%EC%9B%90%EC%9D%B8-%EC%82%AC%EC%97%85%EC%84%B1-%EB%B6%80%EC%A1%B1%EA%B3%BC-%ED%96%89%EC%A0%95-%EC%A0%88%EC%B0%A8-%ED%98%84%ED%99%A9.html</id>
     <title>은마아파트 재건축 지연 원인: 사업성 부족과 행정 절차 현황</title>
@@ -237,13 +245,5 @@
     <published>2026-11-22T12:13:17+09:00</published>
     <updated>2026-11-22T12:13:17+09:00</updated>
     <summary type="text">핵심 요약 - AI 기반 재난문자가 수능 당일 오류로 30초 만에 중단되는 혼란 발생 - 기술 신뢰와 감독 체계 간 괴리로 인한 정보 전달 공백 초래 - 수험생 및 시민을 위한 수동 점검 및 대체 경로 확인법 필요 - 사후 대응 매뉴얼 숙지가 유사 시 위급 상황</summary>
-  </entry>
-  <entry>
-    <id>https://obededom-hub.github.io/%ED%81%90%EB%A0%88%EC%9D%B4%ED%84%B0-%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4-%EC%9C%A0%EC%B6%9C-%EC%82%AC%EA%B3%A0-%EC%9D%B4%EB%A0%87%EA%B2%8C-%EB%8C%80%EC%9D%91%ED%95%B4%EC%95%BC-%ED%95%A9%EB%8B%88%EB%8B%A4.html</id>
-    <title>큐레이터 개인정보 유출 사고, 이렇게 대응해야 합니다</title>
-    <link href="https://obededom-hub.github.io/%ED%81%90%EB%A0%88%EC%9D%B4%ED%84%B0-%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4-%EC%9C%A0%EC%B6%9C-%EC%82%AC%EA%B3%A0-%EC%9D%B4%EB%A0%87%EA%B2%8C-%EB%8C%80%EC%9D%91%ED%95%B4%EC%95%BC-%ED%95%A9%EB%8B%88%EB%8B%A4.html" rel="alternate"/>
-    <published>2026-11-22T00:22:44+09:00</published>
-    <updated>2026-11-22T00:22:44+09:00</updated>
-    <summary type="text">핵심 요약 - 컬리 큐레이터 1만 699명 개인정보 유출 사실 공식 확인 - 주민등록번호 등 민감정보 노출로 2차 피해 우려 - 개인정보보호법 위반으로 과징금 및 형사처벌 진행 - 개인은 즉시 비밀번호 변경 및 부정 사용 모니터링 필수 🚨 사고 개요 및 노</summary>
   </entry>
 </feed>
