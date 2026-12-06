@@ -148,7 +148,7 @@ main{padding:28px 0 40px}
 .post-body section{scroll-margin-top:16px}
 ul.check{list-style:none;padding-left:0}
 ul.check li{padding-left:1.6em;position:relative}
-ul.check li:before{content:"¹3";position:absolute;left:0;color:var(--brand);font-weight:700}
+ul.check li:before{content:"✓";position:absolute;left:0;color:var(--brand);font-weight:700}
 .checklist{margin:28px 0;padding:14px 18px;border:1px dashed #b9d6c5;border-radius:12px}
 .faq h3{font-size:1.02rem;margin:18px 0 6px}
 sup.cite a{color:var(--brand);text-decoration:none;font-size:.75em;margin-left:1px}
