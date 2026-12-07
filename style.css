@@ -66,7 +66,8 @@ main{padding:28px 0 40px}
 .key-facts th{width:30%;text-align:left}
 .post-meta{color:var(--muted);font-size:.88rem;margin-bottom:18px}
 .hero{margin:0 0 20px;border-radius:12px;overflow:hidden}
-.hero img{width:100%;display:block}
+.hero img,.mid img,.mid-figure img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block}
+figure.mid{margin:26px 0;border-radius:12px;overflow:hidden;box-shadow:0 4px 16px rgba(0,0,0,.08)}
 .post-body{font-size:1.02rem;color:#222}
 .post-body p{margin:0 0 1.05em;line-height:1.8}
 .post-body a{color:var(--brand)}
@@ -101,7 +102,6 @@ main{padding:28px 0 40px}
 .quote{border-left:4px solid #cdd5cf;margin:0 0 1.2em;padding:6px 16px;color:#444;background:#f6f8f7;border-radius:0 8px 8px 0;font-style:italic}
 /* 미드 이미지 */
 .mid-figure{margin:26px 0;border-radius:12px;overflow:hidden;box-shadow:0 4px 16px rgba(0,0,0,.08)}
-.mid-figure img{width:100%;display:block}
 /* FAQ */
 .faq{margin-top:34px}
 .faq-item{border:1px solid var(--line);border-radius:10px;margin:0 0 10px;background:#fff;overflow:hidden}
