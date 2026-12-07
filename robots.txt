@@ -15,3 +15,5 @@ Disallow: /trendly-kor/
 
 Sitemap: https://obededom-hub.github.io/sitemap_index.xml
 Sitemap: https://obededom-hub.github.io/sitemap.xml
+
+#DaumWebMasterTool:3787ba49fa443785894b989ecc1ecc50ae93491689d57c128083298da8c461ae:bP4otEqnO6ueGvsUbhOWPQ==
