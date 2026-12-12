@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>엔진엑스 취약점 보안 업데이트, 지금 안 하면 안 되는 이유</title>
-<meta name="description" content="엔진엑스 보안 취약점의 핵심과 기술적 분석 최근 공개된 엔진엑스(EngineX) 관련 보안 취약점은 단순한 버그가 아닌, 서비스의 핵심 로직을 타격하는 구조적 결함으로 평가받고 있습니다. 공격자들은 인증 우회 및 권한 상승을 통해 서버 관리자의 권한을 탈취할 수">
-<meta property="og:title" content="엔진엑스 취약점 보안 업데이트, 지금 안 하면 안 되는 이유">
+<title>엔진엑스 5건 치명적 취약점, 서버 권한 탈취 방지 긴급 조치법</title>
+<meta name="description" content="국내 보안 기업 티오리가 발견한 엔진엑스 원격 코드 실행 취약점 5건은 서버 최고 관리자 권한 탈취로 이어질 수 있어 즉시 업데이트가 필요하다. 과학기술정보통신부와 한국인터넷진흥원은 개인정보 유출 및 서비스 중단 방지를 위해 긴급 보안 업데이트를 권고">
+<meta property="og:title" content="엔진엑스 5건 치명적 취약점, 서버 권한 탈취 방지 긴급 조치법">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://obededom-hub.github.io/%EC%97%94%EC%A7%84%EC%97%91%EC%8A%A4-%EC%B7%A8%EC%95%BD%EC%A0%90-%EB%B3%B4%EC%95%88-%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8-%EC%A7%80%EA%B8%88-%EC%95%88-%ED%95%98%EB%A9%B4-%EC%95%88-%EB%90%98%EB%8A%94-%EC%9D%B4%EC%9C%A0.html">
 <meta property="og:site_name" content="TRENDLY">
-<meta property="og:description" content="엔진엑스 보안 취약점의 핵심과 기술적 분석 최근 공개된 엔진엑스(EngineX) 관련 보안 취약점은 단순한 버그가 아닌, 서비스의 핵심 로직을 타격하는 구조적 결함으로 평가받고 있습니다. 공격자들은 인증 우회 및 권한 상승을 통해 서버 관리자의 권한을 탈취할 수">
+<meta property="og:description" content="국내 보안 기업 티오리가 발견한 엔진엑스 원격 코드 실행 취약점 5건은 서버 최고 관리자 권한 탈취로 이어질 수 있어 즉시 업데이트가 필요하다. 과학기술정보통신부와 한국인터넷진흥원은 개인정보 유출 및 서비스 중단 방지를 위해 긴급 보안 업데이트를 권고">
 <meta property="og:image" content="https://obededom-hub.github.io/%EC%97%94%EC%A7%84%EC%97%91%EC%8A%A4-%EC%B7%A8%EC%95%BD%EC%A0%90-%EB%B3%B4%EC%95%88-%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8-%EC%A7%80%EA%B8%88-%EC%95%88-%ED%95%98%EB%A9%B4-%EC%95%88-%EB%90%98%EB%8A%94-%EC%9D%B4%EC%9C%A0.png">
 <link rel="canonical" href="https://obededom-hub.github.io/%EC%97%94%EC%A7%84%EC%97%91%EC%8A%A4-%EC%B7%A8%EC%95%BD%EC%A0%90-%EB%B3%B4%EC%95%88-%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8-%EC%A7%80%EA%B8%88-%EC%95%88-%ED%95%98%EB%A9%B4-%EC%95%88-%EB%90%98%EB%8A%94-%EC%9D%B4%EC%9C%A0.html">
 <link rel="stylesheet" href="/style.css?v=e3bd6f67">
@@ -19,7 +19,7 @@
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6952949196869825" crossorigin="anonymous"></script>
 <meta name="google-site-verification" content="XOz6q_etBP9YpTnyHTP8dqXywPLh8VZHcLLWGXiTGCs">
 <meta name="naver-site-verification" content="68ede127193e99519a7cfa7e793254cd98510e26">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://obededom-hub.github.io/%EC%97%94%EC%A7%84%EC%97%91%EC%8A%A4-%EC%B7%A8%EC%95%BD%EC%A0%90-%EB%B3%B4%EC%95%88-%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8-%EC%A7%80%EA%B8%88-%EC%95%88-%ED%95%98%EB%A9%B4-%EC%95%88-%EB%90%98%EB%8A%94-%EC%9D%B4%EC%9C%A0.html"}, "headline": "엔진엑스 취약점 보안 업데이트, 지금 안 하면 안 되는 이유", "description": "엔진엑스 보안 취약점의 핵심과 기술적 분석 최근 공개된 엔진엑스(EngineX) 관련 보안 취약점은 단순한 버그가 아닌, 서비스의 핵심 로직을 타격하는 구조적 결함으로 평가받고 있습니다. 공격자들은 인증 우회 및 권한 상승을 통해 서버 관리자의 권한을 탈취할 수", "inLanguage": "ko-KR", "datePublished": "2026-11-20T18:20:10+09:00", "dateModified": "2026-11-20T18:20:10+09:00", "author": {"@type": "Organization", "name": "TRENDLY 편집부", "url": "https://obededom-hub.github.io/about.html"}, "publisher": {"@type": "Organization", "name": "TRENDLY", "url": "https://obededom-hub.github.io/", "logo": {"@type": "ImageObject", "url": "https://obededom-hub.github.io/og-default.png"}}, "image": ["https://obededom-hub.github.io/%EC%97%94%EC%A7%84%EC%97%91%EC%8A%A4-%EC%B7%A8%EC%95%BD%EC%A0%90-%EB%B3%B4%EC%95%88-%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8-%EC%A7%80%EA%B8%88-%EC%95%88-%ED%95%98%EB%A9%B4-%EC%95%88-%EB%90%98%EB%8A%94-%EC%9D%B4%EC%9C%A0.png"]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://obededom-hub.github.io/"}, {"@type": "ListItem", "position": 2, "name": "이슈·트렌드", "item": "https://obededom-hub.github.io/category/issue.html"}, {"@type": "ListItem", "position": 3, "name": "엔진엑스 취약점 보안 업데이트, 지금 안 하면 안 되는 이유", "item": "https://obededom-hub.github.io/엔진엑스-취약점-보안-업데이트-지금-안-하면-안-되는-이유.html"}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://obededom-hub.github.io/%EC%97%94%EC%A7%84%EC%97%91%EC%8A%A4-%EC%B7%A8%EC%95%BD%EC%A0%90-%EB%B3%B4%EC%95%88-%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8-%EC%A7%80%EA%B8%88-%EC%95%88-%ED%95%98%EB%A9%B4-%EC%95%88-%EB%90%98%EB%8A%94-%EC%9D%B4%EC%9C%A0.html"}, "headline": "엔진엑스 5건 치명적 취약점, 서버 권한 탈취 방지 긴급 조치법", "description": "국내 보안 기업 티오리가 발견한 엔진엑스 원격 코드 실행 취약점 5건은 서버 최고 관리자 권한 탈취로 이어질 수 있어 즉시 업데이트가 필요하다. 과학기술정보통신부와 한국인터넷진흥원은 개인정보 유출 및 서비스 중단 방지를 위해 긴급 보안 업데이트를 권고", "inLanguage": "ko-KR", "datePublished": "2026-11-20T18:20:10+09:00", "dateModified": "2026-11-20T18:20:10+09:00", "author": {"@type": "Organization", "name": "TRENDLY 편집부", "url": "https://obededom-hub.github.io/about.html"}, "publisher": {"@type": "Organization", "name": "TRENDLY", "url": "https://obededom-hub.github.io/", "logo": {"@type": "ImageObject", "url": "https://obededom-hub.github.io/og-default.png"}}, "image": ["https://obededom-hub.github.io/%EC%97%94%EC%A7%84%EC%97%91%EC%8A%A4-%EC%B7%A8%EC%95%BD%EC%A0%90-%EB%B3%B4%EC%95%88-%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8-%EC%A7%80%EA%B8%88-%EC%95%88-%ED%95%98%EB%A9%B4-%EC%95%88-%EB%90%98%EB%8A%94-%EC%9D%B4%EC%9C%A0.png"]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://obededom-hub.github.io/"}, {"@type": "ListItem", "position": 2, "name": "이슈·트렌드", "item": "https://obededom-hub.github.io/category/issue.html"}, {"@type": "ListItem", "position": 3, "name": "엔진엑스 5건 치명적 취약점, 서버 권한 탈취 방지 긴급 조치법", "item": "https://obededom-hub.github.io/엔진엑스-취약점-보안-업데이트-지금-안-하면-안-되는-이유.html"}]}]}</script>
 <meta property="article:section" content="이슈·트렌드">
 
 </head>
@@ -45,8 +45,8 @@
 <p class="wrap tagline">지금 한국에서 관심이 높은 이슈, 꼭 필요한 정보만 정리합니다</p>
 <main class="wrap" id="main">
 <article>
-  <nav class="crumbs" aria-label="현재 위치"><a href="/">홈</a> › <a href="/category/issue.html">이슈·트렌드</a> › <span>엔진엑스 취약점 보안 업데이트, 지금 안 하면 안 되는 이유</span></nav>
-  <h1 class="post-title">엔진엑스 취약점 보안 업데이트, 지금 안 하면 안 되는 이유</h1>
+  <nav class="crumbs" aria-label="현재 위치"><a href="/">홈</a> › <a href="/category/issue.html">이슈·트렌드</a> › <span>엔진엑스 5건 치명적 취약점, 서버 권한 탈취 방지 긴급 조치법</span></nav>
+  <h1 class="post-title">엔진엑스 5건 치명적 취약점, 서버 권한 탈취 방지 긴급 조치법</h1>
   <div class="post-meta"><time datetime="2026-11-20T18:20:10+09:00">2026-11-20 18:20</time> · 업데이트 <time datetime="2026-12-06T01:32:25+09:00">2026-12-06 01:32</time> · TRENDLY 편집부 · 읽는 시간 13분</div>
   <nav class="outline" aria-label="이 글의 구성"><p class="outline-h">이 글의 구성<small>본문 8개 주제 · 읽는 시간 약 13분</small></p><ol class="parts"><li class="part intro"><span class="tag">서론</span><ol><li><a href="#intro">핵심 답</a></li></ol></li><li class="part body"><span class="tag">본론</span><ol><li><a href="#s1">엔진엑스 치명적 취약점의 실제 위험도는 어느 정도인가</a></li><li><a href="#s2">AI가 11년간 숨겨진 결함을 어떻게 찾아냈나</a></li><li><a href="#s3">정부와 국제 보안 기관의 긴급 대응 현황은 무엇인가</a></li><li><a href="#s4">PHP 기반 홈페이지 운영자는 어떤 조치를 취해야 하나</a></li><li><a href="#s5">개인정보 유출과 서비스 중단을 막는 방법은 무엇인가</a></li><li><a href="#s6">클라우드 환경에서 엔진엑스 보안 업데이트는 어떻게 조율되나</a></li><li><a href="#s7">보안 업데이트가 어려운 시스템은 어떻게 분리하나</a></li><li><a href="#s8">보안 공지 확인과 버전 점검은 어디서 하나</a></li></ol></li><li class="part end"><span class="tag">결론</span><ol><li><a href="#conclusion">정리하면</a></li><li><a href="#sources">출처</a></li></ol></li></ol></nav>
   <span class="part-label">서론 · 핵심 답</span>
@@ -205,7 +205,7 @@
 </table></div></section><span class="part-label">결론 · 정리</span><section class="conclusion" id="conclusion"><h2>정리하면</h2><p>국내 보안 기업 티오리가 발견한 엔진엑스 원격 코드 실행 취약점 5건은 서버 최고 관리자 권한 탈취로 이어질 수 있어 즉시 업데이트가 필요하다<sup class="cite"><a href="https://www.yna.co.kr/view/AKR20261119000251017" rel="nofollow noopener" target="_blank">[6]</a></sup>. 과학기술정보통신부와 한국인터넷진흥원은 개인정보 유출 및 서비스 중단 방지를 위해 긴급 보안 업데이트를 권고했다<sup class="cite"><a href="https://bizok.incheon.go.kr/open_content/bbs.do?act=detail&amp;msg_no=649&amp;bcd=notice" rel="nofollow noopener" target="_blank">[2]</a></sup>. 당장 업데이트가 어려운 시스템은 인터넷에서 분리하거나 일시적으로 중단하는 기술적 조치가 요구된다<sup class="cite"><a href="https://bizok.incheon.go.kr/open_content/bbs.do?act=detail&amp;msg_no=2025&amp;bcd=policy" rel="nofollow noopener" target="_blank">[1]</a></sup>.</p></section><div class="related-info" id="sources"><h2>출처 (정보 기준일 2026-12-06)</h2><ul><li><a href="https://bizok.incheon.go.kr/open_content/bbs.do?act=detail&amp;msg_no=2025&amp;bcd=policy" rel="nofollow noopener" target="_blank">정책자료실 - 웹사이트 개발 언어 ‘PHP’ 보안 취약점 관련 긴급 보안...</a> (2026-12-06 확인)</li><li><a href="https://bizok.incheon.go.kr/open_content/bbs.do?act=detail&amp;msg_no=649&amp;bcd=notice" rel="nofollow noopener" target="_blank">공지사항 - 웹사이트 개발 언어 ‘PHP’ 보안 취약점 관련 긴급 보안...</a> (2026-12-06 확인)</li><li><a href="https://www.yna.co.kr/view/AKR20261119000251017" rel="nofollow noopener" target="_blank">세계 웹사이트 30% 쓰는 엔진엑스 &#x27;보안 비상&#x27;…정부 긴급 권고 (종합)...</a> (2026-12-06 확인)</li></ul></div>
 <div class="related-posts" role="complementary" aria-label="관련 글">
   <h2>📌 같은 주제 · 계속 읽기</h2>
-  <ul><li><a href="/한미-전작권-전환-왜-지금-신중론이-거세지는-걸까.html">한미 전작권 전환, 왜 지금 신중론이 거세지는 걸까?</a></li><li><a href="/2026년-개인택시-면허-지역별-가격과-매매-흐름-정리.html">2026년 개인택시 면허 지역별 가격과 매매 흐름 정리</a></li><li><a href="/법원경매정보로-사건-검색부터-입찰-준비까지-초보자-가이드.html">법원경매정보로 사건 검색부터 입찰 준비까지 초보자 가이드</a></li><li><a href="/은마아파트-재건축-지연-원인-사업성-부족과-행정-절차-현황.html">은마아파트 재건축 지연 원인: 사업성 부족과 행정 절차 현황</a></li></ul>
+  <ul><li><a href="/2026년-개인택시-면허-지역별-가격과-매매-흐름-정리.html">2026년 개인택시 면허 지역별 가격과 매매 흐름 정리</a></li><li><a href="/법원경매정보로-사건-검색부터-입찰-준비까지-초보자-가이드.html">법원경매정보로 사건 검색부터 입찰 준비까지 초보자 가이드</a></li><li><a href="/은마아파트-재건축-지연-원인-사업성-부족과-행정-절차-현황.html">은마아파트 재건축 지연 원인: 사업성 부족과 행정 절차 현황</a></li><li><a href="/퇴근-후-1시간-부업-7가지-진짜-가능한-현실적인-선택.html">퇴근 후 1시간 부업 7가지, 직장인 현실적 선택과 시작법 정리</a></li></ul>
 </div></div>
 </article></main>
 <button class="to-top" type="button" aria-label="맨 위로">↑</button>
@@ -217,7 +217,7 @@
   </div>
 </footer>
 <script>
-window.generatedAt = "2026-12-10T06:44:07.932664";
+window.generatedAt = "2026-12-12T12:15:34.823738";
 </script>
 <script src="/ui.js?v=e3bd6f67" defer></script>
 </body>
