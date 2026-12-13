@@ -2,10 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://obededom-hub.github.io/</id>
   <title>TRENDLY</title>
-  <updated>2026-12-13T00:23:28+09:00</updated>
+  <updated>2026-12-13T12:12:55+09:00</updated>
   <link href="https://obededom-hub.github.io/" rel="alternate"/>
   <link href="https://obededom-hub.github.io/feed.xml" rel="self"/>
   <author><name>TRENDLY 편집부</name></author>
+  <entry>
+    <id>https://obededom-hub.github.io/%EC%A2%85%ED%95%A9%EA%B2%80%EC%A7%84-%EC%86%8C%EA%B2%AC%EC%84%9C-%EC%88%98%EC%B9%98-%EC%9D%BD%EB%8A%94-%EB%B2%95-%EC%A0%95%EC%83%81-%EB%B2%94%EC%9C%84%EC%99%80-%EC%9C%84%ED%97%98%EA%B5%B0-%ED%8C%90%EC%A0%95-%EA%B8%B0%EC%A4%80-%EC%B4%9D%EC%A0%95%EB%A6%AC.html</id>
+    <title>종합검진 소견서 수치 읽는 법: 정상 범위와 위험군 판정 기준 총정리</title>
+    <link href="https://obededom-hub.github.io/%EC%A2%85%ED%95%A9%EA%B2%80%EC%A7%84-%EC%86%8C%EA%B2%AC%EC%84%9C-%EC%88%98%EC%B9%98-%EC%9D%BD%EB%8A%94-%EB%B2%95-%EC%A0%95%EC%83%81-%EB%B2%94%EC%9C%84%EC%99%80-%EC%9C%84%ED%97%98%EA%B5%B0-%ED%8C%90%EC%A0%95-%EA%B8%B0%EC%A4%80-%EC%B4%9D%EC%A0%95%EB%A6%AC.html" rel="alternate"/>
+    <published>2026-12-13T12:12:55+09:00</published>
+    <updated>2026-12-13T12:12:55+09:00</updated>
+    <summary type="text">건강검진 종합판정 등급별 의미와 간 기능·혈당·지질 수치 해석 기준을 정리하고, 정밀검사 필요 시점 및 결과지 활용법을 안내한다.</summary>
+  </entry>
   <entry>
     <id>https://obededom-hub.github.io/12%EC%9B%94-%EC%9D%80%ED%96%89-%EC%A0%90%EC%8B%AC%EC%8B%9C%EA%B0%84-%EB%B0%8F-%ED%9C%B4%EC%9D%BC-%EC%95%88%EB%82%B4%EC%99%80-%EC%98%A8%EB%9D%BC%EC%9D%B8-%EB%B1%85%ED%82%B9-%ED%99%9C%EC%9A%A9%EB%B2%95-%EC%A0%95%EB%A6%AC.html</id>
     <title>12월 은행 점심시간 및 휴일 안내와 온라인 뱅킹 활용법 정리</title>
@@ -237,13 +245,5 @@
     <published>2026-11-20T18:21:01+09:00</published>
     <updated>2026-11-20T18:21:01+09:00</updated>
     <summary type="text">전세 수급은 가격, 대출 금리, 준공 물량, 거래량이 주요 요인으로 작용하며, 임대차 2법 도입 이후 시장 구조가 변화했다. 정부는 20년 의무 임대 기간을 통해 장기 임대 재고를 늘려 변동성을 완화하려 한다. 다만 개인별 위험도는 지역과 자산 상황에</summary>
-  </entry>
-  <entry>
-    <id>https://obededom-hub.github.io/%EC%97%94%EC%A7%84%EC%97%91%EC%8A%A4-%EC%B7%A8%EC%95%BD%EC%A0%90-%EB%B3%B4%EC%95%88-%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8-%EC%A7%80%EA%B8%88-%EC%95%88-%ED%95%98%EB%A9%B4-%EC%95%88-%EB%90%98%EB%8A%94-%EC%9D%B4%EC%9C%A0.html</id>
-    <title>엔진엑스 5건 치명적 취약점, 서버 권한 탈취 방지 긴급 조치법</title>
-    <link href="https://obededom-hub.github.io/%EC%97%94%EC%A7%84%EC%97%91%EC%8A%A4-%EC%B7%A8%EC%95%BD%EC%A0%90-%EB%B3%B4%EC%95%88-%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8-%EC%A7%80%EA%B8%88-%EC%95%88-%ED%95%98%EB%A9%B4-%EC%95%88-%EB%90%98%EB%8A%94-%EC%9D%B4%EC%9C%A0.html" rel="alternate"/>
-    <published>2026-11-20T18:20:10+09:00</published>
-    <updated>2026-11-20T18:20:10+09:00</updated>
-    <summary type="text">국내 보안 기업 티오리가 발견한 엔진엑스 원격 코드 실행 취약점 5건은 서버 최고 관리자 권한 탈취로 이어질 수 있어 즉시 업데이트가 필요하다. 과학기술정보통신부와 한국인터넷진흥원은 개인정보 유출 및 서비스 중단 방지를 위해 긴급 보안 업데이트를 권고</summary>
   </entry>
 </feed>
