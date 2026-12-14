@@ -2,17 +2,25 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://obededom-hub.github.io/</id>
   <title>TRENDLY</title>
-  <updated>2026-12-14T09:05:23+09:00</updated>
+  <updated>2026-12-14T18:18:14+09:00</updated>
   <link href="https://obededom-hub.github.io/" rel="alternate"/>
   <link href="https://obededom-hub.github.io/feed.xml" rel="self"/>
   <author><name>TRENDLY 편집부</name></author>
+  <entry>
+    <id>https://obededom-hub.github.io/%ED%98%88%EC%95%95-%EC%A0%95%EC%83%81%EB%B2%94%EC%9C%84-120-80mmHg-%EA%B8%B0%EC%A4%80%EA%B3%BC-%EA%B3%A0%ED%98%88%EC%95%95-%EC%A0%84%EB%8B%A8%EA%B3%84-%EA%B5%AC%EB%B6%84-%EB%B0%8F-%EC%83%9D%ED%99%9C%EC%8A%B5%EA%B4%80-%EA%B4%80%EB%A6%AC%EB%B2%95-%EC%A0%95%EB%A6%AC.html</id>
+    <title>혈압 정상범위 120/80mmHg 기준과 고혈압 전단계 구분 및 생활습관 관리법 정리</title>
+    <link href="https://obededom-hub.github.io/%ED%98%88%EC%95%95-%EC%A0%95%EC%83%81%EB%B2%94%EC%9C%84-120-80mmHg-%EA%B8%B0%EC%A4%80%EA%B3%BC-%EA%B3%A0%ED%98%88%EC%95%95-%EC%A0%84%EB%8B%A8%EA%B3%84-%EA%B5%AC%EB%B6%84-%EB%B0%8F-%EC%83%9D%ED%99%9C%EC%8A%B5%EA%B4%80-%EA%B4%80%EB%A6%AC%EB%B2%95-%EC%A0%95%EB%A6%AC.html" rel="alternate"/>
+    <published>2026-12-14T18:18:14+09:00</published>
+    <updated>2026-12-14T18:18:14+09:00</updated>
+    <summary type="text">정상 혈압 수치는 수축기(최고) 혈압이 120mmHg 미만, 이완기(최저) 혈압이 80mmHg 미만인 경우입니다. 고혈압 전단계는 수축기 121~139mmHg 또는 이완기 81~89mmHg이며, 고혈압 진단 기준은 수축기 140mmHg 이상 또는 이완</summary>
+  </entry>
   <entry>
     <id>https://obededom-hub.github.io/%EB%8C%80%EC%83%81%ED%8F%AC%EC%A7%84-%ED%9B%84-%EC%8B%A0%EA%B2%BD%ED%86%B5-%EC%8B%A0%EA%B2%BD%EC%B0%A8%EB%8B%A8-%EC%8B%9C%EC%88%A0-%EC%A2%85%EB%A5%98-%EB%82%B4%EA%B2%8C-%EB%A7%9E%EB%8A%94-%EC%84%A0%ED%83%9D%EC%9D%80.html</id>
     <title>대상포진 후 신경통 신경차단 시술 종류, 내게 맞는 선택은?</title>
     <link href="https://obededom-hub.github.io/%EB%8C%80%EC%83%81%ED%8F%AC%EC%A7%84-%ED%9B%84-%EC%8B%A0%EA%B2%BD%ED%86%B5-%EC%8B%A0%EA%B2%BD%EC%B0%A8%EB%8B%A8-%EC%8B%9C%EC%88%A0-%EC%A2%85%EB%A5%98-%EB%82%B4%EA%B2%8C-%EB%A7%9E%EB%8A%94-%EC%84%A0%ED%83%9D%EC%9D%80.html" rel="alternate"/>
     <published>2026-12-14T09:05:23+09:00</published>
     <updated>2026-12-14T09:05:23+09:00</updated>
-    <summary type="text">## 핵심 요약 📌 - 대상포진 후 신경통은 시간이 해결하지 못하면 시술 치료가 필수적입니다. - 단순 차단, 고주파 열응고, 경막외 주사는 통증 부위와 정도에 따라 다릅니다. - 1차로 신경차단 후 효과가 없으면 고주파나 스테로이드 투여 순서로 넘어갑니다. - 시술</summary>
+    <summary type="text">핵심 요약 📌 - 대상포진 후 신경통은 시간이 해결하지 못하면 시술 치료가 필수적입니다. - 단순 차단, 고주파 열응고, 경막외 주사는 통증 부위와 정도에 따라 다릅니다. - 1차로 신경차단 후 효과가 없으면 고주파나 스테로이드 투여 순서로 넘어갑니다. - 시술</summary>
   </entry>
   <entry>
     <id>https://obededom-hub.github.io/%EA%B0%A4%EB%9F%AD%EC%8B%9C-Z%ED%8F%B4%EB%93%9C8-%EA%B0%80%EA%B2%A9-948-100%EC%9B%90%EB%B6%80%ED%84%B0-%EC%99%80%EC%9D%B4%EB%93%9C-%ED%8F%BC%ED%8C%A9%ED%84%B0%EC%99%80-%EC%B6%9C%EA%B3%A0%EA%B0%80-%EB%B9%84%EA%B5%90-%EB%B6%84%EC%84%9D.html</id>
@@ -237,13 +245,5 @@
     <published>2026-11-22T00:22:44+09:00</published>
     <updated>2026-11-22T00:22:44+09:00</updated>
     <summary type="text">2026년 11월 발생한 컬리 큐레이터 개인정보 유출 사고의 규모와 유출 항목을 확인하고, 최소 5만 원에서 최대 15만 원 상당의 보상 절차와 악성메일 주의 요령을 정리한다.</summary>
-  </entry>
-  <entry>
-    <id>https://obededom-hub.github.io/%ED%95%9C%EB%AF%B8-%EC%A0%84%EC%9E%91%EA%B6%8C-%EC%A0%84%ED%99%98-%EC%99%9C-%EC%A7%80%EA%B8%88-%EC%8B%A0%EC%A4%91%EB%A1%A0%EC%9D%B4-%EA%B1%B0%EC%84%B8%EC%A7%80%EB%8A%94-%EA%B1%B8%EA%B9%8C.html</id>
-    <title>한미 전작권 전환 신중론 배경과 2026년 최신 동향 정리</title>
-    <link href="https://obededom-hub.github.io/%ED%95%9C%EB%AF%B8-%EC%A0%84%EC%9E%91%EA%B6%8C-%EC%A0%84%ED%99%98-%EC%99%9C-%EC%A7%80%EA%B8%88-%EC%8B%A0%EC%A4%91%EB%A1%A0%EC%9D%B4-%EA%B1%B0%EC%84%B8%EC%A7%80%EB%8A%94-%EA%B1%B8%EA%B9%8C.html" rel="alternate"/>
-    <published>2026-11-21T12:17:41+09:00</published>
-    <updated>2026-11-21T12:17:41+09:00</updated>
-    <summary type="text">전작권 전환은 북한의 핵·미사일 위협 고도화와 한국군 지휘통제능력 검증 필요성으로 인해 일정 없이 추진되어 왔다. 2025년 제27차 KIDD에서 '상당한 진전'을 공감했으나, 2026년 제29차 회의에서는 전환 가속화보다 동맹 현대화와 MRO 협력</summary>
   </entry>
 </feed>
