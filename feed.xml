@@ -2,10 +2,18 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://obededom-hub.github.io/</id>
   <title>TRENDLY</title>
-  <updated>2026-12-14T00:22:44+09:00</updated>
+  <updated>2026-12-14T09:05:23+09:00</updated>
   <link href="https://obededom-hub.github.io/" rel="alternate"/>
   <link href="https://obededom-hub.github.io/feed.xml" rel="self"/>
   <author><name>TRENDLY 편집부</name></author>
+  <entry>
+    <id>https://obededom-hub.github.io/%EB%8C%80%EC%83%81%ED%8F%AC%EC%A7%84-%ED%9B%84-%EC%8B%A0%EA%B2%BD%ED%86%B5-%EC%8B%A0%EA%B2%BD%EC%B0%A8%EB%8B%A8-%EC%8B%9C%EC%88%A0-%EC%A2%85%EB%A5%98-%EB%82%B4%EA%B2%8C-%EB%A7%9E%EB%8A%94-%EC%84%A0%ED%83%9D%EC%9D%80.html</id>
+    <title>대상포진 후 신경통 신경차단 시술 종류, 내게 맞는 선택은?</title>
+    <link href="https://obededom-hub.github.io/%EB%8C%80%EC%83%81%ED%8F%AC%EC%A7%84-%ED%9B%84-%EC%8B%A0%EA%B2%BD%ED%86%B5-%EC%8B%A0%EA%B2%BD%EC%B0%A8%EB%8B%A8-%EC%8B%9C%EC%88%A0-%EC%A2%85%EB%A5%98-%EB%82%B4%EA%B2%8C-%EB%A7%9E%EB%8A%94-%EC%84%A0%ED%83%9D%EC%9D%80.html" rel="alternate"/>
+    <published>2026-12-14T09:05:23+09:00</published>
+    <updated>2026-12-14T09:05:23+09:00</updated>
+    <summary type="text">## 핵심 요약 📌 - 대상포진 후 신경통은 시간이 해결하지 못하면 시술 치료가 필수적입니다. - 단순 차단, 고주파 열응고, 경막외 주사는 통증 부위와 정도에 따라 다릅니다. - 1차로 신경차단 후 효과가 없으면 고주파나 스테로이드 투여 순서로 넘어갑니다. - 시술</summary>
+  </entry>
   <entry>
     <id>https://obededom-hub.github.io/%EA%B0%A4%EB%9F%AD%EC%8B%9C-Z%ED%8F%B4%EB%93%9C8-%EA%B0%80%EA%B2%A9-948-100%EC%9B%90%EB%B6%80%ED%84%B0-%EC%99%80%EC%9D%B4%EB%93%9C-%ED%8F%BC%ED%8C%A9%ED%84%B0%EC%99%80-%EC%B6%9C%EA%B3%A0%EA%B0%80-%EB%B9%84%EA%B5%90-%EB%B6%84%EC%84%9D.html</id>
     <title>갤럭시 Z폴드8 가격 948,100원부터, 와이드 폼팩터와 출고가 비교 분석</title>
@@ -237,13 +245,5 @@
     <published>2026-11-21T12:17:41+09:00</published>
     <updated>2026-11-21T12:17:41+09:00</updated>
     <summary type="text">전작권 전환은 북한의 핵·미사일 위협 고도화와 한국군 지휘통제능력 검증 필요성으로 인해 일정 없이 추진되어 왔다. 2025년 제27차 KIDD에서 '상당한 진전'을 공감했으나, 2026년 제29차 회의에서는 전환 가속화보다 동맹 현대화와 MRO 협력</summary>
-  </entry>
-  <entry>
-    <id>https://obededom-hub.github.io/%ED%95%9C%EA%B5%AD-%EC%A6%9D%EC%8B%9C-%EA%B0%9C%ED%98%81-%EB%85%B8%EB%AC%B4%EB%9D%BC%EA%B0%80-%EB%B3%B8-%EC%A7%84%EC%A7%9C-%EB%8B%A8%EA%B3%84%EB%8A%94.html</id>
-    <title>한국 증시 개혁 현황: 외국인 불신과 재계 반대 속 자본시장 변화 분석</title>
-    <link href="https://obededom-hub.github.io/%ED%95%9C%EA%B5%AD-%EC%A6%9D%EC%8B%9C-%EA%B0%9C%ED%98%81-%EB%85%B8%EB%AC%B4%EB%9D%BC%EA%B0%80-%EB%B3%B8-%EC%A7%84%EC%A7%9C-%EB%8B%A8%EA%B3%84%EB%8A%94.html" rel="alternate"/>
-    <published>2026-11-21T06:11:48+09:00</published>
-    <updated>2026-11-21T06:11:48+09:00</updated>
-    <summary type="text">한국 증시 개혁은 밸류업 프로그램과 상법 개정을 통해 진행되었으나, 외국인 투자자들은 새 정부의 진정성에 의문을 제기하며 일부는 한국 투자 비중 축소를 권고했다. 거버넌스 포럼에 따르면 지난 10년간 한국 증시의 총주주수익률은 약 5%에 불과했으며,</summary>
   </entry>
 </feed>
